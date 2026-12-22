@@ -2,7 +2,7 @@
 
 An excess-return model on tangible book value, with eight bank health checks and a market-implied ROTCE solve.
 
-**[Project page](https://stuartwelch52.github.io/projects/wells-fargo.html)** | **[Portfolio](https://stuartwelch52.github.io/)** | **[Methodology](METHODOLOGY.md)** | **[Data sources](DATA_SOURCES.md)** | **[Verification](VERIFICATION.md)**
+**[Project page](https://stuartwelch.github.io/projects/wells-fargo.html)** | **[Portfolio](https://stuartwelch.github.io/)** | **[Methodology](METHODOLOGY.md)** | **[Data sources](DATA_SOURCES.md)** | **[Verification](VERIFICATION.md)**
 
 ## Summary
 
@@ -22,7 +22,7 @@ Base value is $89.18 a share against a $73.94 price, 21% upside. That clears my 
 
 | File | Contents |
 |---|---|
-| [WFC_Bank_Valuation.xlsx](https://github.com/Stuartwelch52/wells-fargo-bank-valuation/raw/main/workbooks/WFC_Bank_Valuation.xlsx) | Bank valuation model |
+| [WFC_Bank_Valuation.xlsx](https://github.com/stuartwelch/wells-fargo-bank-valuation/raw/main/workbooks/WFC_Bank_Valuation.xlsx) | Bank valuation model |
 
 ## Screenshots
 
@@ -54,6 +54,6 @@ Base value is $89.18 a share against a $73.94 price, 21% upside. That clears my 
 
 ## About
 
-Built by Stuart Welch. [LinkedIn](https://www.linkedin.com/in/stuartwwelch/) | [Portfolio](https://stuartwelch52.github.io/)
+Built by Stuart Welch. [LinkedIn](https://www.linkedin.com/in/stuartwwelch/) | [Portfolio](https://stuartwelch.github.io/)
 
 Educational analysis based on public information. Not investment advice. Results are dated and depend on the assumptions shown.
