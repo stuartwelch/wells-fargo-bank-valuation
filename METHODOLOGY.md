@@ -32,4 +32,4 @@ CET1 buffer, ROTCE, ROA, efficiency, charge-offs, net interest margin, reserve c
 - Long-run ROTCE of 15.0% is higher than any full year from 2023 to 2025 (13.1%, 13.4%, 14.6%).
 - CET1 of 10.0% is at the low end of management's target range while risk-weighted assets are growing.
 - Fourth-quarter buybacks were not disclosed at the valuation date, so none are modeled.
-- I worked at Wells Fargo in customer service in 2021 and 2022. This analysis uses public filings only.
+- Stuart Welch worked at Wells Fargo in customer service in 2021 and 2022. This analysis uses public filings only.
